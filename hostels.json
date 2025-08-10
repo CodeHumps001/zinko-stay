@@ -1,0 +1,144 @@
+[
+  {
+    "id": 1,
+    "name": "Blue Haven Homestel",
+    "description": "A modern homestel with comfortable rooms and free WiFi. Located near Zinko’s main street.",
+    "price": "₵4562 / year",
+    "img": "./images/e1.jpg",
+    "images": ["./images/b2.jpg", "./images/k1.jpg",  "./images/s1.jpg"],
+    "cheapOfferAmenities": ["Free WiFi", "Air Conditioning", "24/7 Security"],
+    "goodOfferAmenities": ["Breakfast Included", "Swimming Pool", "Gym"],
+    "location": "<iframe src='https://maps.google.com/... ' width='100%' height='300' style='border:0;' allowfullscreen loading='lazy'></iframe>",
+    "reviews": [
+      {"customer": "John Doe", "date": "2025-01-15", "comment": "Great service!"},
+      {"customer": "Jane Smith", "date": "2025-01-20", "comment": "Excellent comfort and value."}
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Sunny Side Homestel",
+    "description": "Bright rooms with natural light and cheerful decor; close to local attractions.",
+    "price": "₵3650 / year",
+    "img": "./images/e2.jpg",
+    "images": ["./images/b3.jpg", "./images/k2.jpg",  "./images/s4.jpg"],
+    "cheapOfferAmenities": ["Complimentary Breakfast", "Free Parking"],
+    "goodOfferAmenities": ["Fitness Center", "Rooftop Lounge"],
+    "location": "<iframe src='https://maps.google.com/... ' width='100%' height='300' style='border:0;' allowfullscreen loading='lazy'></iframe>",
+    "reviews": [
+      {"customer": "Alice Brown", "date": "2025-02-10", "comment": "Loved the ambiance!"},
+      {"customer": "Bob Green", "date": "2025-02-12", "comment": "Very comfortable stay."}
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Palm View Homestel",
+    "description": "Relax in comfortable settings with lush garden views and easy access to public transport.",
+    "price": "₵2738 / year",
+    "img": "./images/e3.jpg",
+    "images": ["./images/b3.jpg", "./images/k3.jpg",  "./images/s5.jpg"],
+    "cheapOfferAmenities": ["Budget-friendly", "Free WiFi"],
+    "goodOfferAmenities": ["Breakfast Options", "Air Conditioning"],
+    "location": "<iframe src='https://maps.google.com/... ' width='100%' height='300' style='border:0;' allowfullscreen loading='lazy'></iframe>",
+    "reviews": [
+      {"customer": "Chris P.", "date": "2025-03-05", "comment": "Great value for money!"}
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Dreamy Daze Homestel",
+    "description": "Enjoy quirky decor and a relaxing atmosphere perfect for a dreamy escape from the daily grind.",
+    "price": "₵3346 / year  ",
+    "img": "./images/e4.jpg",
+    "images": ["./images/b4.jpg", "./images/k4.jpg",  "./images/s4.jpg"],
+    "cheapOfferAmenities": ["Free WiFi", "Complimentary Tea"],
+    "goodOfferAmenities": ["Modern Art Decor", "Lounge Area"],
+    "location": "<iframe src='https://maps.google.com/... ' width='100%' height='300' style='border:0;' allowfullscreen loading='lazy'></iframe>",
+    "reviews": [
+      {"customer": "Diane K.", "date": "2025-04-01", "comment": "A unique experience!"}
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Urban Oasis Homestel",
+    "description": "A chic hideaway in the city’s heart with modern amenities and stylish decor.",
+    "price": "₵3954 / year",
+    "img": "./images/e5.webp",
+    "images": ["./images/b5.jpg", "./images/k5.jpg",  "./images/s5.jpg"],
+    "cheapOfferAmenities": ["Free WiFi", "Complimentary Coffee"],
+    "goodOfferAmenities": ["Spa Services", "Rooftop Dining"],
+    "location": "<iframe src='https://maps.google.com/... ' width='100%' height='300' style='border:0;' allowfullscreen loading='lazy'></iframe>",
+    "reviews": [
+      {"customer": "Evan L.", "date": "2025-05-15", "comment": "Loved the urban vibe!"}
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Coastal Comfort Homestel",
+    "description": "Relax by the coast enjoying soothing sea views and breezy comforts in a relaxed setting.",
+    "price": "₵4258 / year",
+    "img": "./images/e6.webp",
+    "images": ["./images/b2.jpg", "./images/k6.jpg",  "./images/s6.webp"],
+    "cheapOfferAmenities": ["Beach Access", "Sun Lounge"],
+    "goodOfferAmenities": ["Breakfast Included", "Concierge Service"],
+    "location": "<iframe src='https://maps.google.com/... ' width='100%' height='300' style='border:0;' allowfullscreen loading='lazy'></iframe>",
+    "reviews": [
+      {"customer": "Fiona S.", "date": "2025-06-05", "comment": "Incredible coastal vibe!"}
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Mountain Retreat Homestel",
+    "description": "Experience tranquility in the mountains with panoramic views and a refreshing escape from the busy city life.",
+    "price": "₵4866 / year",
+    "img": "./images/e7.jpg",
+    "images": ["./images/b5.jpg", "./images/k8.jpg",  "./images/s7.jpg"],
+    "cheapOfferAmenities": ["Free WiFi", "Outdoor Seating"],
+    "goodOfferAmenities": ["Gourmet Breakfast", "Spa Facilities"],
+    "location": "<iframe src='https://maps.google.com/... ' width='100%' height='300' style='border:0;' allowfullscreen loading='lazy'></iframe>",
+    "reviews": [
+      {"customer": "George H.", "date": "2025-07-10", "comment": "A refreshing mountain escape!"}
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Serene Stay Homestel",
+    "description": "A peaceful retreat offering serene environments, modern comforts, and exceptional service.",
+    "price": "₵3802 / year",
+    "img": "./images/e9.jpeg",
+    "images": ["./images/b3.jpg", "./images/k9.jpg",  "./images/s9.jpg"],
+    "cheapOfferAmenities": ["Free WiFi", "Cozy Ambiance"],
+    "goodOfferAmenities": ["Complimentary Breakfast", "Fitness Center"],
+    "location": "<iframe src='https://maps.google.com/... ' width='100%' height='300' style='border:0;' allowfullscreen loading='lazy'></iframe>",
+    "reviews": [
+      {"customer": "Hannah M.", "date": "2025-08-01", "comment": "A very serene and relaxing place!"}
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Lush Life Homestel",
+    "description": "Immerse yourself in luxury and lush surroundings with top-notch facilities and impeccable service.",
+    "price": "₵5171 / year",
+    "img": "./images/e8.jpg",
+    "images": ["./images/b4.jpg", "./images/k8.jpg",  "./images/s8.jpg"],
+    "cheapOfferAmenities": ["Free WiFi"],
+    "goodOfferAmenities": ["Gourmet Dining", "Concierge Service"],
+    "location": "<iframe src='https://maps.google.com/... ' width='100%' height='300' style='border:0;' allowfullscreen loading='lazy'></iframe>",
+    "reviews": [
+      {"customer": "Ian R.", "date": "2025-09-15", "comment": "A lush and vibrant experience!"}
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Sunrise Homestel",
+    "description": "Wake up to stunning sunrise views, enjoy a comfortable stay, and experience exceptional hospitality.",
+    "price": "₵3498 / year",
+    "img": "./images/ee.webp",
+    "images": ["./images/b2.jpg", "./images/kk.jpg",  "./images/ss.jpg"],
+    "cheapOfferAmenities": ["Free WiFi", "Complimentary Coffee"],
+    "goodOfferAmenities": ["In-room Dining", "Laundry Service"],
+    "location": "<iframe src='https://maps.google.com/... ' width='100%' height='300' style='border:0;' allowfullscreen loading='lazy'></iframe>",
+    "reviews": [
+      {"customer": "Julie F.", "date": "2025-10-05", "comment": "A beautiful and peaceful start to the day!"}
+    ]
+  }
+]
